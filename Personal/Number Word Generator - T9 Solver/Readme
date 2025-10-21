@@ -1,0 +1,28 @@
+Number Word Generator - T9 SolverThis is a C language command-line application designed to solve the classic telephone keypad word problem (similar to T9 texting). It takes a 7-digit numerical input and generates all $3^7 = 2,187$ possible 7-letter combinations, checking each against a dictionary file to find valid English words.
+
+Features:
+T9 Word Generation: Efficiently generates all 2,187 possible 7-letter combinations from the input digits based on the standard phone keypad mapping (e.g., 2=ABC, 7=PRS).
+
+7-Digit Input Validation: Prompts the user for a 7-digit number, ensuring all entered digits are valid (2 through 9).
+
+Dictionary Lookup: Compares each generated 7-letter combination against a required dictionary file (words.txt) to identify real words.
+
+Progress Tracking: Displays a real-time progress counter in the console showing how many combinations have been checked out of the total 2,187.
+
+Output File: All valid words found are appended to the output file (FoundWords.txt).
+
+Prerequisites:
+A C Compiler (e.g., GCC, Clang, MSVC).
+
+words.txt: A dictionary file containing a list of words, one word per line, must be in the same directory as the executable.
+
+Usage
+Compile the C source files (Project.c and NumberWordGenrator.h).
+
+Ensure the words.txt dictionary is present.
+
+Run the executable: ./Project.exe
+
+When prompted, enter a 7-digit number (digits 2-9 only).
+
+The program will execute the generation and search, writing any results to FoundWords.txt
